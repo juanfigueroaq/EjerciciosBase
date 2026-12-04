@@ -4,9 +4,13 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Bienvenidos a mi app</Text>
-      <Text>Estoy aprendiendo react native</Text>
+      <View>
+      <Text>MI PERFIL</Text>
+      <Text>Nombre: Juan Figueroa</Text>
+      <Text>Curso: Segundo E2</Text>
+      <Text>Especialidad: Programacion</Text>
       <StatusBar style="auto" />
+      </View>
     </View>
   );
 }
