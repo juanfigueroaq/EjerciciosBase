@@ -4,14 +4,14 @@ import { StyleSheet, Text, View, Button, Alert } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-        <Text>Unidad Educativa Tecnico Salesiano</Text>
-      <Text>Bienvenidos a este espacio de prueva</Text>
-      <Button title="Oferta Academica"
-        onPress={() => Alert.alert('Oferta', 'Ofertas de aprendisaje')} />
-      <Button title="Horarios"
-        onPress={() => Alert.alert('Horarios', 'Horarios de clases de cada nivel')} />
-      <Button title="Contacto"
-        onPress={() => Alert.alert('Contacto', 'Contacto numerico de la isntitucion')} />
+        <Text>Mi agenda</Text>
+      <Text>Juan Figueroa</Text>
+      <Button title="Clases"
+        onPress={() => Alert.alert('Clases', 'Donde estan todas las clases de la semana')} />
+      <Button title="Actividades"
+        onPress={() => Alert.alert('Actividades', 'Mis actividades pendientes por realizar')} />
+      <Button title="Recordatorios"
+        onPress={() => Alert.alert('Recordatorio', 'Simples anotaciones para no olvidar de algunas cosas :3 ')} />
       <StatusBar style="auto" />
     </View>
   );
